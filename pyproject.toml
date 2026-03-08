@@ -5,10 +5,14 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+    "anthropic>=0.40.0",
+    "fastapi>=0.115.0",
+    "httpx>=0.27.0",
     "mcp[cli]>=1.6.0",
     "openai>=1.74.0",
     "python-dotenv>=1.1.0",
     "requests>=2.32.3",
     "tzdata>=2025.2",
     "ujson>=5.10.0",
+    "uvicorn>=0.32.0",
 ]
